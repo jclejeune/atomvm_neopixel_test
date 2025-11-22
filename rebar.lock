@@ -1,0 +1,4 @@
+[{<<"atomvm_neopixel">>,
+  {git,"https://github.com/atomvm/atomvm_neopixel.git",
+       {ref,"4eaea236ff36b5faf4027b4c25d2e26418b590ec"}},
+  0}].
